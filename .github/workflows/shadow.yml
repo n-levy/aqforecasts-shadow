@@ -3,6 +3,11 @@
 # Secrets: R2_ACCOUNT_ID, R2_READ_ACCESS_KEY_ID, R2_READ_SECRET_ACCESS_KEY, HISTORY_READ_TOKEN (all read-only).
 name: Shadow forecasts
 on:
+  schedule:   # UTC. The first run that finds the day's lock does the work; later ones find nothing to do.
+    - cron: "17 9 * * *"
+    - cron: "17 11 * * *"
+    - cron: "17 13 * * *"
+    - cron: "47 14 * * *"
   workflow_dispatch:
     inputs:
       day: {description: "Issue date YYYY-MM-DD (empty = today, UTC)", required: false, default: ""}
