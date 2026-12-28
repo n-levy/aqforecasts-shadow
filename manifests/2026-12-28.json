@@ -1,0 +1,46 @@
+{
+ "adapter_commit": "b0a0ef8fb0d43b4869680bffcc923cf165476aa6",
+ "file": "2026-12-28.csv.gz",
+ "first_valid_time": {
+  "A": "2026-12-28T16:00:00+00:00",
+  "B": "2026-12-29T16:00:00+00:00",
+  "C": "2026-12-29T00:00:00+00:00",
+  "D": "2026-12-30T00:00:00+00:00"
+ },
+ "frozen_zip_sha256": "a7eaa84ed0f4cb5cfc7f421f6ce459aebc5612ce79863215f4a5167a38303ef9",
+ "inputs": {
+  "cams_slots_2026-12-28.csv": "db5e0f15a6668678f292302e3a4ad781889cc6f437919bfa496b193120cd6807",
+  "history.json": "08bbfb6ee6f45b83f6bee34215615cef32dd4f94de7a23f114141b9e40c7d476",
+  "manifest_2026-12-28.json": "628f833e830f66cb7ad8ccfb623fe0607d97bc0fc2af90d9f7cc44597835cda5",
+  "observations_2026-12-22.csv.gz": "c4c7cc7b1cf1251334b45170100e6c62dac14638bf0434b50af1adf22354b1c0",
+  "observations_2026-12-23.csv.gz": "038979b774a7d2fd23f9e57ecedb7f190895c8522eac17117da9f8b148158461",
+  "observations_2026-12-24.csv.gz": "d6e8c67d9f6b7dc10c473bc20879759d18c9cb09512fa779fea4f5317155bed3",
+  "observations_2026-12-25.csv.gz": "c1ee0d11cf782c2240706650b7fc2e9f970110762b231ebbafc9659374c0a47d",
+  "observations_tail_2026-12-28.csv.gz": "6cd952ec69359abbef2ceda5232219ee3963a934e3f34380159d104f1a6d0d80",
+  "raw40_2026-12-28.csv.gz": "7e8b2bdafb3581064ddba23ecc97a09f9c1335fbf1a72bcef53d37665879c15d"
+ },
+ "inputs_retrieved_utc": "2026-12-28T23:58:57+00:00",
+ "issue_day": "2026-12-28",
+ "key_sha256": "77f564e3d6e4703d23dfb187d5a2cbb434260d121a8d612aff77c4cccfa39bd9",
+ "note": "Extra evidence, not the registered analysis. The commit time shows whether a slot was issued before its first valid time.",
+ "rows": 14570,
+ "rows_by_cell": {
+  "no2_A": 1061,
+  "no2_B": 1061,
+  "no2_C": 1039,
+  "no2_D": 1039,
+  "o3_A": 1103,
+  "o3_B": 1103,
+  "o3_C": 1068,
+  "o3_D": 1068,
+  "pm10_A": 894,
+  "pm10_B": 894,
+  "pm10_C": 885,
+  "pm10_D": 885,
+  "pm25_A": 623,
+  "pm25_B": 623,
+  "pm25_C": 612,
+  "pm25_D": 612
+ },
+ "sha256": "9408047552996e694b4f63e700efac8e419b278b05778d77a898105fea4d740a"
+}
