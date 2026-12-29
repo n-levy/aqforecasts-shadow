@@ -3,11 +3,13 @@
 # Secrets: R2_ACCOUNT_ID, R2_READ_ACCESS_KEY_ID, R2_READ_SECRET_ACCESS_KEY, HISTORY_READ_TOKEN (all read-only).
 name: Shadow forecasts
 on:
-  schedule:   # UTC. The first run that finds the day's lock does the work; later ones find nothing to do.
+  schedule:   # UTC. GitHub starts these runs 4 to 10 hours late, so they are set early. A run waits for the day's lock;
+              # the first one that finds it does the work, later ones find nothing to do.
+    - cron: "17 1 * * *"
+    - cron: "17 3 * * *"
+    - cron: "17 5 * * *"
+    - cron: "17 7 * * *"
     - cron: "17 9 * * *"
-    - cron: "17 11 * * *"
-    - cron: "17 13 * * *"
-    - cron: "47 14 * * *"
   workflow_dispatch:
     inputs:
       day: {description: "Issue date YYYY-MM-DD (empty = today, UTC)", required: false, default: ""}
@@ -19,7 +21,7 @@ concurrency: {group: shadow, cancel-in-progress: false}
 jobs:
   shadow:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262        # v4.4.0
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262        # v4.4.0
@@ -45,10 +47,16 @@ jobs:
           D="${DAY:-$(date -u +%F)}"
           [[ "$D" =~ ^20[0-9]{2}-[0-9]{2}-[0-9]{2}$ ]] || { echo "Not a date"; exit 1; }
           echo "D=$D" >> "$GITHUB_ENV"
-          rc=0
-          "$RUNNER_TEMP/model/bin/python" _private/adapter/shadow_download.py run --day "$D" --history _private/history --cache "$RUNNER_TEMP/inputs" \
-            --out . --commit "$(git -C _private rev-parse HEAD)" > "$RUNNER_TEMP/run.txt" 2>&1 || rc=$?
-          grep '^STATUS ' "$RUNNER_TEMP/run.txt" || echo "STATUS none"
+          while :; do
+            rc=0
+            "$RUNNER_TEMP/model/bin/python" _private/adapter/shadow_download.py run --day "$D" --history _private/history --cache "$RUNNER_TEMP/inputs" \
+              --out . --commit "$(git -C _private rev-parse HEAD)" > "$RUNNER_TEMP/run.txt" 2>&1 || rc=$?
+            S="$(grep '^STATUS ' "$RUNNER_TEMP/run.txt" || echo "STATUS none")"
+            # Wait only for a lock that can still come: the lock's deadline is 14:00 UTC.
+            if [ "$S" = "STATUS not locked yet" ] && [ "$D" = "$(date -u +%F)" ] && [ "$(date -u +%H%M)" -lt 1410 ]; then sleep 300; continue; fi
+            break
+          done
+          echo "$S"
           F="forecasts/${D:0:4}/${D:5:2}/$D.csv.gz"
           if [ -f "$F" ]; then sha256sum "$F"; fi
           exit "$rc"
