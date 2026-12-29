@@ -1,0 +1,47 @@
+{
+ "adapter_commit": "b0a0ef8fb0d43b4869680bffcc923cf165476aa6",
+ "file": "2026-12-29.csv.gz",
+ "first_valid_time": {
+  "A": "2026-12-29T16:00:00+00:00",
+  "B": "2026-12-30T16:00:00+00:00",
+  "C": "2026-12-30T00:00:00+00:00",
+  "D": "2026-12-31T00:00:00+00:00"
+ },
+ "frozen_zip_sha256": "a7eaa84ed0f4cb5cfc7f421f6ce459aebc5612ce79863215f4a5167a38303ef9",
+ "inputs": {
+  "cams_slots_2026-12-29.csv": "3a33ecf857b2c6de628114eaea291d56392ac3f40c195e6759fc1307318dc243",
+  "history.json": "08bbfb6ee6f45b83f6bee34215615cef32dd4f94de7a23f114141b9e40c7d476",
+  "manifest_2026-12-29.json": "3648aaff301066aa2703c9f9e91ab4a681fd5b17f4e5545b2c92ec8e9df35433",
+  "observations_2026-12-22.csv.gz": "c4c7cc7b1cf1251334b45170100e6c62dac14638bf0434b50af1adf22354b1c0",
+  "observations_2026-12-23.csv.gz": "038979b774a7d2fd23f9e57ecedb7f190895c8522eac17117da9f8b148158461",
+  "observations_2026-12-24.csv.gz": "d6e8c67d9f6b7dc10c473bc20879759d18c9cb09512fa779fea4f5317155bed3",
+  "observations_2026-12-25.csv.gz": "c1ee0d11cf782c2240706650b7fc2e9f970110762b231ebbafc9659374c0a47d",
+  "observations_2026-12-26.csv.gz": "421fafc93231beba4d0d6139d828c9e8f76e8669b778a44f64514a4e0b684c0e",
+  "observations_tail_2026-12-29.csv.gz": "03f1fc7604bf83b4e9c43c779f9cc3cc6dfeca96a425782e8b8ced62ccb0529e",
+  "raw40_2026-12-29.csv.gz": "b7a946c511deca10b5452d454bf5db157d8c2e9dacd29157c3dc32b8d0b8285f"
+ },
+ "inputs_retrieved_utc": "2026-12-29T17:17:04+00:00",
+ "issue_day": "2026-12-29",
+ "key_sha256": "77f564e3d6e4703d23dfb187d5a2cbb434260d121a8d612aff77c4cccfa39bd9",
+ "note": "Extra evidence, not the registered analysis. The commit time shows whether a slot was issued before its first valid time.",
+ "rows": 17513,
+ "rows_by_cell": {
+  "no2_A": 1247,
+  "no2_B": 1247,
+  "no2_C": 1289,
+  "no2_D": 1289,
+  "o3_A": 1288,
+  "o3_B": 1288,
+  "o3_C": 1319,
+  "o3_D": 1319,
+  "pm10_A": 1054,
+  "pm10_B": 1054,
+  "pm10_C": 1093,
+  "pm10_D": 1102,
+  "pm25_A": 718,
+  "pm25_B": 718,
+  "pm25_C": 744,
+  "pm25_D": 744
+ },
+ "sha256": "bed34eb639c11ae986361bce664b9aca026fb8f2bc514a890cb7b302eb2b13c1"
+}
