@@ -1,0 +1,49 @@
+{
+ "adapter_commit": "b0a0ef8fb0d43b4869680bffcc923cf165476aa6",
+ "file": "2026-12-31.csv.gz",
+ "first_valid_time": {
+  "A": "2026-12-31T16:00:00+00:00",
+  "B": "2027-01-01T16:00:00+00:00",
+  "C": "2027-01-01T00:00:00+00:00",
+  "D": "2027-01-02T00:00:00+00:00"
+ },
+ "frozen_zip_sha256": "a7eaa84ed0f4cb5cfc7f421f6ce459aebc5612ce79863215f4a5167a38303ef9",
+ "inputs": {
+  "cams_slots_2026-12-31.csv": "c339e95f88292eaf4293ca54680ec8c7ac022b92d065015268ec7a5a015b4017",
+  "history.json": "08bbfb6ee6f45b83f6bee34215615cef32dd4f94de7a23f114141b9e40c7d476",
+  "manifest_2026-12-31.json": "473833f4d97d847383adf45b36a159e24c49b985c51c7fcb5e7ee22ad41158ea",
+  "observations_2026-12-22.csv.gz": "c4c7cc7b1cf1251334b45170100e6c62dac14638bf0434b50af1adf22354b1c0",
+  "observations_2026-12-23.csv.gz": "038979b774a7d2fd23f9e57ecedb7f190895c8522eac17117da9f8b148158461",
+  "observations_2026-12-24.csv.gz": "d6e8c67d9f6b7dc10c473bc20879759d18c9cb09512fa779fea4f5317155bed3",
+  "observations_2026-12-25.csv.gz": "c1ee0d11cf782c2240706650b7fc2e9f970110762b231ebbafc9659374c0a47d",
+  "observations_2026-12-26.csv.gz": "421fafc93231beba4d0d6139d828c9e8f76e8669b778a44f64514a4e0b684c0e",
+  "observations_2026-12-27.csv.gz": "7d29ad2b3469961f6922df34ca131f3d35e2dcb61a5915b27fdf22a044b3c0a8",
+  "observations_2026-12-28.csv.gz": "0f76a5e0d79472a138f1c303e09a4b1855f82e669b75e149a986bfdc1f53f328",
+  "observations_tail_2026-12-31.csv.gz": "431c9d3e62fef4c4034b9f909921f8bd39f1b3e4c388203f56fa5038f58e76ca",
+  "raw40_2026-12-31.csv.gz": "d415f9b184d47fb2bce7cb9588221abd087cb6074470db422fc9c639175c1cda"
+ },
+ "inputs_retrieved_utc": "2026-12-31T10:20:30+00:00",
+ "issue_day": "2026-12-31",
+ "key_sha256": "77f564e3d6e4703d23dfb187d5a2cbb434260d121a8d612aff77c4cccfa39bd9",
+ "note": "Extra evidence, not the registered analysis. The commit time shows whether a slot was issued before its first valid time.",
+ "rows": 17477,
+ "rows_by_cell": {
+  "no2_A": 1274,
+  "no2_B": 1274,
+  "no2_C": 1264,
+  "no2_D": 1264,
+  "o3_A": 1302,
+  "o3_B": 1302,
+  "o3_C": 1293,
+  "o3_D": 1293,
+  "pm10_A": 1063,
+  "pm10_B": 1063,
+  "pm10_C": 1080,
+  "pm10_D": 1085,
+  "pm25_A": 732,
+  "pm25_B": 732,
+  "pm25_C": 727,
+  "pm25_D": 729
+ },
+ "sha256": "038f7b191becf5553981936ce8cd6fca63247ba776d4e32b9e9e67aedd6d2371"
+}
