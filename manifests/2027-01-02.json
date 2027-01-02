@@ -1,0 +1,51 @@
+{
+ "adapter_commit": "b0a0ef8fb0d43b4869680bffcc923cf165476aa6",
+ "file": "2027-01-02.csv.gz",
+ "first_valid_time": {
+  "A": "2027-01-02T16:00:00+00:00",
+  "B": "2027-01-03T16:00:00+00:00",
+  "C": "2027-01-03T00:00:00+00:00",
+  "D": "2027-01-04T00:00:00+00:00"
+ },
+ "frozen_zip_sha256": "a7eaa84ed0f4cb5cfc7f421f6ce459aebc5612ce79863215f4a5167a38303ef9",
+ "inputs": {
+  "cams_slots_2027-01-02.csv": "66e62707b85231f2678b1e2a970c2d3d20f6b730de1419042e7455675cca6157",
+  "history.json": "08bbfb6ee6f45b83f6bee34215615cef32dd4f94de7a23f114141b9e40c7d476",
+  "manifest_2027-01-02.json": "790c566bd505b8b6e25833e2bd044d0ebe24437d07e4b47cb1391c6734cb7c60",
+  "observations_2026-12-22.csv.gz": "c4c7cc7b1cf1251334b45170100e6c62dac14638bf0434b50af1adf22354b1c0",
+  "observations_2026-12-23.csv.gz": "038979b774a7d2fd23f9e57ecedb7f190895c8522eac17117da9f8b148158461",
+  "observations_2026-12-24.csv.gz": "d6e8c67d9f6b7dc10c473bc20879759d18c9cb09512fa779fea4f5317155bed3",
+  "observations_2026-12-25.csv.gz": "c1ee0d11cf782c2240706650b7fc2e9f970110762b231ebbafc9659374c0a47d",
+  "observations_2026-12-26.csv.gz": "421fafc93231beba4d0d6139d828c9e8f76e8669b778a44f64514a4e0b684c0e",
+  "observations_2026-12-27.csv.gz": "7d29ad2b3469961f6922df34ca131f3d35e2dcb61a5915b27fdf22a044b3c0a8",
+  "observations_2026-12-28.csv.gz": "0f76a5e0d79472a138f1c303e09a4b1855f82e669b75e149a986bfdc1f53f328",
+  "observations_2026-12-29.csv.gz": "92df051edd776f38dca36e8afb598afcdae0ba253a435ae5374240fbba07cc25",
+  "observations_2026-12-30.csv.gz": "f1106e344cea0405099f9318ca6e66d0cebe914629beff5c6a2178caf2973e2f",
+  "observations_tail_2027-01-02.csv.gz": "0d0df3087f8f3d1ca326c05b35c054722c2ebbeb6b84cd0f0086ed93b04f9e76",
+  "raw40_2027-01-02.csv.gz": "b824bd484fb737e514b1e8dba9a83c69df2bd83c9b30b4be91b513b24aaaad03"
+ },
+ "inputs_retrieved_utc": "2027-01-02T10:19:13+00:00",
+ "issue_day": "2027-01-02",
+ "key_sha256": "77f564e3d6e4703d23dfb187d5a2cbb434260d121a8d612aff77c4cccfa39bd9",
+ "note": "Extra evidence, not the registered analysis. The commit time shows whether a slot was issued before its first valid time.",
+ "rows": 9337,
+ "rows_by_cell": {
+  "no2_A": 564,
+  "no2_B": 564,
+  "no2_C": 638,
+  "no2_D": 602,
+  "o3_A": 611,
+  "o3_B": 610,
+  "o3_C": 685,
+  "o3_D": 649,
+  "pm10_A": 661,
+  "pm10_B": 660,
+  "pm10_C": 734,
+  "pm10_D": 648,
+  "pm25_A": 419,
+  "pm25_B": 419,
+  "pm25_C": 451,
+  "pm25_D": 422
+ },
+ "sha256": "7e39d6a6f98f6ef67ee82df1d63735c31d927365150193b241e323730ffc93e3"
+}
